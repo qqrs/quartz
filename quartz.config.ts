@@ -11,7 +11,7 @@ const config: QuartzConfig = {
     pageTitle: "qqkb",
     pageTitleSuffix: "",
     enableSPA: true,
-    enablePopovers: true,
+    enablePopovers: false,
     analytics: {
       provider: "umami",
       websiteId: "f4e71aeb-d2fd-4a80-aff8-ae19ba6d4605",
